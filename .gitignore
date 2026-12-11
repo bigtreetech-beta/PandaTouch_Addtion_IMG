@@ -1,0 +1,2 @@
+# Installed dependencies; recreate with npm ci.
+/node_modules/

@@ -5,7 +5,8 @@
 ### 1.2 Open power shell
 * git clone https://github.com/bigtreetech-beta/PandaTouch_Addtion_IMG.git
 * cd PandaTouch_Addtion_IMG
-### 1.3 Run the server.js
+### 1.3 Install dependencies and run the server
+* npm ci
 * node server.js
 ### 1.4 open browser and input the address: http://localhost:3000
 
