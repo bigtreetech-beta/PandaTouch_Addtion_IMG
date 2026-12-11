@@ -18,8 +18,8 @@ This version uses the V1.0.8.1 base IMG. Use the generated resources with the ma
 
 | Button | Output |
 | --- | --- |
-| Generate add-on IMG (previously Generate) | A language and optional custom panda image package, without the base resources. |
-| Generate complete IMG (previously Generate fat) | The base resources plus the language and optional custom panda image, in one IMG file. |
+| Generate | A language and optional custom panda image package, without the base resources. |
+| Generate fat | The base resources plus the language and optional custom panda image, in one IMG file. |
 
 Upload a YAML file containing one language and/or a PNG image. The V1.0.8.1 translation template has 1,195 entries; keep the template keys, their order, and formatting placeholders such as `%d` and `%s` unchanged. The current templates are available in the [Translation directory](https://github.com/bigtreetech/PandaTouch/tree/master/Translation).
 

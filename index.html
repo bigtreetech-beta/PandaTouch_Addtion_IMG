@@ -100,8 +100,8 @@
         请注意：生成的img文件将配置默认的熊猫PNG，如您此前修改过该PNG，请在此项中再次上传以生成带有您个性化图片的img文件
     </p>
 
-    <button id="submit">Generate add-on IMG (language / image)</button>
-    <button id="submit_fat">Generate complete IMG</button>
+    <button id="submit">Generate</button>
+    <button id="submit_fat">Generate fat</button>
     <P>firmware:V1.0.8.1</P>
     <div id="output" style="margin-top: 20px;"></div>
 
@@ -114,8 +114,8 @@
                 ymlLabel: "Select YML file",
                 pngLabel: "Select new_panda png file",
                 previewTitle: "Preview Image",
-                generateButton: "Generate add-on IMG (language / image)",
-                generateButton_fat: "Generate complete IMG",
+                generateButton: "Generate",
+                generateButton_fat: "Generate fat",
                 generateSuccess: "Generate succeeded!",
                 noFilesSelected: "You need to select at least one YML or PNG file",
                 missingPng: "No panda PNG file uploaded, we will use the default panda. Do you want to continue?",
@@ -128,8 +128,8 @@
                 ymlLabel: "选择YML文件",
                 pngLabel: "选择new_panda PNG文件",
                 previewTitle: "预览图片",
-                generateButton: "生成追加 IMG（语言 / 图片）",
-                generateButton_fat: "生成完整 IMG",
+                generateButton: "生成",
+                generateButton_fat: "生成 fat",
                 generateSuccess: "生成成功！",
                 noFilesSelected: "您需要至少选择一个YML文件或PNG文件",
                 missingPng: "您未上传熊猫PNG文件，我们将为您生成带有默认熊猫的文件，是否继续？",
@@ -142,8 +142,8 @@
                 ymlLabel: "Wählen Sie die YML-Datei aus",
                 pngLabel: "Wählen Sie die new_panda PNG-Datei aus",
                 previewTitle: "Bildvorschau",
-                generateButton: "Zusatz-IMG erstellen (Sprache / Bild)",
-                generateButton_fat: "Vollständiges IMG erstellen",
+                generateButton: "Erstellen",
+                generateButton_fat: "Erstellen fat",
                 generateSuccess: "Erstellung erfolgreich!",
                 noFilesSelected: "Sie müssen mindestens eine YML- oder PNG-Datei auswählen",
                 missingPng: "Es wurde keine Panda-PNG-Datei hochgeladen. Wir verwenden den Standard-Panda. Möchten Sie fortfahren?",
@@ -156,8 +156,8 @@
                 ymlLabel: "YMLファイルを選択",
                 pngLabel: "new_panda PNGファイルを選択",
                 previewTitle: "画像プレビュー",
-                generateButton: "追加IMGを生成（言語・画像）",
-                generateButton_fat: "完全なIMGを生成",
+                generateButton: "生成",
+                generateButton_fat: "生成 fat",
                 generateSuccess: "生成に成功しました！",
                 noFilesSelected: "YMLファイルまたはPNGファイルのいずれかを選択する必要があります",
                 missingPng: "パンダのPNGファイルがアップロードされていません。デフォルトのパンダを使用します。続行しますか？",
@@ -170,8 +170,8 @@
                 ymlLabel: "Seleccionar archivo YML",
                 pngLabel: "Seleccionar archivo new_panda PNG",
                 previewTitle: "Vista previa de la imagen",
-                generateButton: "Generar IMG adicional (idioma / imagen)",
-                generateButton_fat: "Generar IMG completo",
+                generateButton: "Generar",
+                generateButton_fat: "Generar fat",
                 generateSuccess: "¡Generación exitosa!",
                 noFilesSelected: "Debe seleccionar al menos un archivo YML o PNG",
                 missingPng: "No se ha subido ningún archivo PNG de panda. Utilizaremos el panda predeterminado. ¿Desea continuar?",
@@ -261,8 +261,6 @@
                 proceed = confirm(langText.missingYml);
                 /*选择了PNG 但是没有选择yml则使用默认的yml*/
                 file_name = file_name+'default_'+selectedLang+'.img';
-            } else {
-                file_name = file_name + 'custom.img';
             }
 
             if (!proceed) {
@@ -323,8 +321,6 @@
             } else if (pngFileInput.files.length > 0 && ymlFileInput.files.length === 0) {
                 proceed = confirm(langText.missingYml); 
                 file_name = file_name +selectedLang+'.img';
-            } else {
-                file_name = file_name + 'custom.img';
             }
 
             if (!proceed) {
